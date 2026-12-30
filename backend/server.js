@@ -8,7 +8,8 @@ const app = express();
 const allowedOrigins = [
   "https://crave-cart-three.vercel.app",
   "https://crave-cart-d3h5hidc2-bhavanavelupally-1314.vercel.app",
-  "https://crave-cart-i6pr9143s-bhavanavelupally-1314.vercel.app"
+  "https://crave-cart-i6pr9143s-bhavanavelupally-1314.vercel.app",
+  "https://crave-cart-k85i9jb4i-bhavanavelupally-1314.vercel.app"
 ];
 
 app.use(cors({
